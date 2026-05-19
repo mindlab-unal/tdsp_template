@@ -1,4 +1,4 @@
-# Project Charter - Entendimiento del Negocio
+# Project Charter - Entendimiento del Negocio 
 
 ## Nombre del Proyecto
 
